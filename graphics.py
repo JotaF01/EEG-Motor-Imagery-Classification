@@ -7,7 +7,7 @@ from matplotlib.figure import Figure
 
 class ReportCharts:
     TEXT,MUTED,GRID,SEED = "#191919","#666666","#e6e6e6","#b3b3b3"
-    METHODS = (("csp_lda","CSA+LDA","#00b894"),("paper_net","Paper network","#f47230"),("evolved_net","Evolved network","#257de0"),)
+    METHODS = (("csp_lda","CSP+LDA","#00b894"),("paper_net","Paper network","#f47230"),("evolved_net","Evolved network","#257de0"),)
     RC = {
         "font.size":10,"axes.edgecolor": MUTED,"axes.labelcolor": TEXT,
         "xtick.color": MUTED, "ytick.color": MUTED,
